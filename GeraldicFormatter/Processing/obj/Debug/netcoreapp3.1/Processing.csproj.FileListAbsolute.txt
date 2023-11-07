@@ -1,0 +1,10 @@
+/Users/macbook/Projects/GeraldicFormatter/Processing/bin/Debug/netcoreapp3.1/Processing.deps.json
+/Users/macbook/Projects/GeraldicFormatter/Processing/bin/Debug/netcoreapp3.1/Processing.dll
+/Users/macbook/Projects/GeraldicFormatter/Processing/bin/Debug/netcoreapp3.1/Processing.pdb
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.csproj.AssemblyReference.cache
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.AssemblyInfoInputs.cache
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.AssemblyInfo.cs
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.csproj.CoreCompileInputs.cache
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.dll
+/Users/macbook/Projects/GeraldicFormatter/Processing/obj/Debug/netcoreapp3.1/Processing.pdb

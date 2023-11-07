@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.810.25
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeraldicFormatter", "GeraldicFormatter\GeraldicFormatter.csproj", "{F91186C7-7883-4B06-BFB6-B4E86A2B6FE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Processing", "Processing\Processing.csproj", "{EE854508-F741-4346-A83C-14BD48C971DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F91186C7-7883-4B06-BFB6-B4E86A2B6FE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F91186C7-7883-4B06-BFB6-B4E86A2B6FE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F91186C7-7883-4B06-BFB6-B4E86A2B6FE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F91186C7-7883-4B06-BFB6-B4E86A2B6FE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE854508-F741-4346-A83C-14BD48C971DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE854508-F741-4346-A83C-14BD48C971DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE854508-F741-4346-A83C-14BD48C971DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE854508-F741-4346-A83C-14BD48C971DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22ABDA25-66B6-4BB5-8619-D99F0550346C}
+	EndGlobalSection
+EndGlobal

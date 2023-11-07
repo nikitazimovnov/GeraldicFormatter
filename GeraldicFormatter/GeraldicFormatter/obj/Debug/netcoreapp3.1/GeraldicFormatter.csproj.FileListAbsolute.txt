@@ -1,0 +1,16 @@
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/GeraldicFormatter.deps.json
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/GeraldicFormatter.runtimeconfig.json
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/GeraldicFormatter.runtimeconfig.dev.json
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/GeraldicFormatter.dll
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/GeraldicFormatter.pdb
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/Processing.dll
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/bin/Debug/netcoreapp3.1/Processing.pdb
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.csproj.AssemblyReference.cache
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.AssemblyInfoInputs.cache
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.AssemblyInfo.cs
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.csproj.CoreCompileInputs.cache
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.csproj.CopyComplete
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.dll
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.pdb
+/Users/macbook/Projects/GeraldicFormatter/GeraldicFormatter/obj/Debug/netcoreapp3.1/GeraldicFormatter.genruntimeconfig.cache
